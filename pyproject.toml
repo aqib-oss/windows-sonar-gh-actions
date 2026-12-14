@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "sonaronwindows"
-version = "1.6.16"
+version = "1.6.17"
 description = "Demo of Sonar scan for GitHub Actions using the Windows OS"
 authors = ["aqib-bhat"]
 license = "MIT License"
